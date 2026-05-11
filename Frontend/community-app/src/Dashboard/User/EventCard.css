@@ -1,0 +1,95 @@
+/* Typography & Background */
+.gradient-text {
+    background: linear-gradient(90deg, #0d6efd, #6610f2);
+    /* -webkit-background-clip: text; */
+    -webkit-text-fill-color: transparent;
+}
+
+.event-dashboard-wrapper {
+    background: #f0f2f5;
+    min-height: 100vh;
+}
+
+/* Modern Card Design */
+.modern-event-card {
+    border: none;
+    border-radius: 24px;
+    background: #ffffff;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+    overflow: hidden;
+}
+
+.modern-event-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.img-container {
+    height: 200px;
+    position: relative;
+    overflow: hidden;
+}
+
+.img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.modern-event-card:hover .img-container img {
+    transform: scale(1.1);
+}
+
+.category-pill {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    border-radius: 12px;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.text-truncate-2 {
+    display: -webkit-box;
+    /* -webkit-line-clamp: 2; */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    height: 3rem;
+}
+
+.action-btn {
+    padding: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.action-btn:hover {
+    letter-spacing: 1px;
+    background-color: #000 !important;
+    border-color: #000 !important;
+}
+
+/* Modal Styling */
+.glass-modal {
+    border-radius: 30px !important;
+    border: none !important;
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.95) !important;
+}
+
+.detail-info-grid {
+    display: grid;
+    gap: 15px;
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.95rem;
+}

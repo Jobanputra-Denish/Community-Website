@@ -1,0 +1,36 @@
+.directory-wrapper {
+  background: #f8f9fa;
+  min-height: 100vh;
+}
+
+.directory-card {
+  transition: all 0.35s ease;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #ffffff;
+}
+
+.directory-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.12);
+}
+
+.directory-card img {
+  transition: transform 0.4s ease;
+}
+
+.directory-card:hover img {
+  transform: scale(1.08);
+}
+
+.description-text {
+  font-size: 14px;
+  color: #6c757d;
+  min-height: 45px;
+}
+
+.stats-badge {
+  font-size: 14px;
+  padding: 6px 15px;
+  border-radius: 50px;
+}
